@@ -1,0 +1,20 @@
+.app-container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/planets-app/planets-bg-img.png');
+  background-size: cover;
+  background-position: center;
+  height: 100%;
+  padding-left: 10vw;
+  padding-right: 10vw;
+  padding-top: 05vh;
+  padding-bottom: 05vh;
+  font-family: Roboto;
+  margin: 0;
+}
+.title {
+  font-size: 40px;
+  color: #05acff;
+  font-family: Roboto;
+  font-weight: Bold;
+  padding-top: 5vh;
+  text-align: center;
+}
